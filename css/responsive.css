@@ -1,0 +1,678 @@
+/* =================================================
+   FOUNDMORTAL
+   COMPLETE RESPONSIVE STYLESHEET
+   Desktop | Laptop | Tablet | Mobile
+================================================= */
+
+
+/* =================================================
+   1. LARGE DESKTOP (1400px AND ABOVE)
+================================================= */
+
+@media (min-width: 1400px) {
+
+    .hero-content {
+        max-width: 1050px;
+    }
+
+    .hero-title {
+        font-size: 150px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+        max-width: 450px;
+    }
+
+    .hero-container {
+        padding-left: 5%;
+    }
+
+}
+
+
+/* =================================================
+   2. LAPTOP (1200px - 1399px)
+================================================= */
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+
+    .hero-title {
+        font-size: 125px;
+    }
+
+    .hero-content {
+        max-width: 900px;
+    }
+
+}
+
+
+/* =================================================
+   3. SMALL LAPTOP (992px - 1199px)
+================================================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .hero-title {
+        font-size: 105px;
+        letter-spacing: -2px;
+    }
+
+    .hero-content {
+        max-width: 800px;
+    }
+
+    .hero-image {
+        background-position: 60% center;
+    }
+
+    .hero-number {
+        font-size: 170px;
+    }
+
+}
+
+
+/* =================================================
+   4. TABLET (768px - 991px)
+================================================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+    /* NAVBAR */
+
+    .navbar {
+        padding: 16px 0;
+    }
+
+    .navbar-collapse {
+        margin-top: 15px;
+        padding: 20px;
+        background: rgba(23, 16, 28, 0.98);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 8px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start !important;
+        gap: 15px !important;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    .hero-container {
+        padding-top: 130px;
+        padding-bottom: 130px;
+    }
+
+    .hero-title {
+        font-size: clamp(70px, 10vw, 95px);
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        max-width: 380px;
+    }
+
+    .hero-image {
+        background-position: 60% center;
+    }
+
+    .hero-number {
+        font-size: 150px;
+    }
+
+
+    /* CINEMATIC EFFECTS */
+
+    .hero-light {
+        width: 350px;
+        height: 350px;
+    }
+
+    .parallax-layer {
+        opacity: 0.6;
+    }
+
+    .particles .particle {
+        width: 2px;
+        height: 2px;
+    }
+
+
+    /* HERO DETAILS */
+
+    .hero-location {
+        bottom: 28px;
+    }
+
+    .scroll-indicator {
+        bottom: 28px;
+    }
+
+}
+
+
+/* =================================================
+   5. MOBILE (576px - 767px)
+================================================= */
+
+@media (min-width: 576px) and (max-width: 767px) {
+
+    /* NAVBAR */
+
+    .navbar {
+        padding: 14px 0;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .navbar-collapse {
+        margin-top: 15px;
+        padding: 20px;
+        background: rgba(23, 16, 28, 0.98);
+        border-radius: 8px;
+    }
+
+    .navbar-nav {
+        align-items: flex-start !important;
+        gap: 12px !important;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    .hero-container {
+        padding-top: 120px;
+        padding-bottom: 140px;
+    }
+
+
+    /* BACKGROUND */
+
+    .hero-image {
+        background-position: 60% center;
+        background-size: cover;
+        transform: scale(1.05);
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(23, 10, 27, 0.85),
+                rgba(23, 10, 27, 0.40)
+            ),
+            linear-gradient(
+                0deg,
+                rgba(23, 10, 27, 0.95),
+                transparent 85%
+            );
+    }
+
+
+    /* TYPOGRAPHY */
+
+    .hero-title {
+        font-size: clamp(55px, 11vw, 78px);
+        line-height: 0.98;
+        letter-spacing: -1.5px;
+    }
+
+    .eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero-description {
+        max-width: 330px;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+
+    /* BUTTONS */
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .primary-btn {
+        padding: 15px 20px;
+        font-size: 10px;
+    }
+
+
+    /* CINEMATIC EFFECTS */
+
+    .hero-light {
+        width: 280px;
+        height: 280px;
+        right: -20%;
+    }
+
+    .parallax-layer {
+        display: none;
+    }
+
+
+    /* HERO DETAILS */
+
+    .hero-location {
+        left: 5%;
+        bottom: 25px;
+        font-size: 8px;
+        gap: 8px;
+    }
+
+    .scroll-indicator {
+        right: 5%;
+        bottom: 20px;
+        font-size: 0;
+    }
+
+    .scroll-arrow {
+        font-size: 22px;
+    }
+
+    .hero-number {
+        top: 18%;
+        right: 2%;
+        font-size: 110px;
+    }
+
+
+    /* SECTIONS */
+
+    .content-section {
+        min-height: 55vh;
+        padding: 90px 7%;
+    }
+
+    .content-section h2 {
+        font-size: clamp(45px, 10vw, 65px);
+    }
+
+}
+
+
+/* =================================================
+   6. SMALL MOBILE (380px - 575px)
+================================================= */
+
+@media (min-width: 380px) and (max-width: 575px) {
+
+    /* NAVBAR */
+
+    .navbar {
+        padding: 14px 0;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .navbar-collapse {
+        margin-top: 15px;
+        padding: 18px;
+        background: rgba(23, 16, 28, 0.98);
+        border-radius: 8px;
+    }
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 100vh;
+        min-height: 100svh;
+    }
+
+    .hero-container {
+        padding-top: 110px;
+        padding-bottom: 130px;
+    }
+
+    .hero-image {
+        background-position: 58% center;
+        transform: scale(1.05);
+    }
+
+    .hero-title {
+        font-size: clamp(48px, 11.5vw, 65px);
+        letter-spacing: -1px;
+        line-height: 0.98;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+        letter-spacing: 1.8px;
+    }
+
+    .hero-description {
+        max-width: 290px;
+        font-size: 12px;
+    }
+
+
+    /* BUTTONS */
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+
+    /* EFFECTS */
+
+    .hero-light {
+        width: 250px;
+        height: 250px;
+        right: -30%;
+    }
+
+    .parallax-layer {
+        display: none;
+    }
+
+
+    /* DETAILS */
+
+    .hero-number {
+        font-size: 95px;
+        top: 18%;
+    }
+
+    .hero-location {
+        font-size: 7px;
+        gap: 6px;
+    }
+
+    .scroll-indicator {
+        font-size: 0;
+    }
+
+
+    /* SECTIONS */
+
+    .content-section {
+        padding: 80px 6%;
+        min-height: 50vh;
+    }
+
+    .content-section h2 {
+        font-size: 45px;
+    }
+
+}
+
+
+/* =================================================
+   7. EXTRA SMALL PHONES (320px - 379px)
+================================================= */
+
+@media (max-width: 379px) {
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .navbar-toggler {
+        padding: 4px 7px;
+    }
+
+
+    /* HERO */
+
+    .hero-container {
+        padding-left: 22px;
+        padding-right: 22px;
+        padding-top: 110px;
+        padding-bottom: 130px;
+    }
+
+    .hero-title {
+        font-size: 46px;
+        letter-spacing: -1.5px;
+        line-height: 1;
+    }
+
+    .eyebrow {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-description {
+        font-size: 11px;
+        max-width: 260px;
+    }
+
+
+    /* BUTTONS */
+
+    .primary-btn {
+        padding: 13px 16px;
+        font-size: 9px;
+    }
+
+
+    /* EFFECTS */
+
+    .hero-light {
+        width: 200px;
+        height: 200px;
+    }
+
+    .parallax-layer {
+        display: none;
+    }
+
+
+    /* DETAILS */
+
+    .hero-number {
+        font-size: 80px;
+    }
+
+    .hero-location {
+        font-size: 6px;
+        letter-spacing: 0.5px;
+    }
+
+    .content-section h2 {
+        font-size: 40px;
+    }
+
+}
+
+
+/* =================================================
+   8. LANDSCAPE MOBILE
+================================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .hero-container {
+        padding-top: 120px;
+        padding-bottom: 100px;
+    }
+
+    .hero-title {
+        font-size: 65px;
+    }
+
+    .hero-description {
+        margin-top: 15px;
+    }
+
+    .hero-actions {
+        margin-top: 20px;
+    }
+
+}
+
+
+/* =================================================
+   9. ACCESSIBILITY
+================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* =================================================
+   10. GLOBAL MOBILE SAFETY
+================================================= */
+
+@media (max-width: 767px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    img,
+    video {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-title {
+        overflow-wrap: normal;
+    }
+
+    .hero-actions a {
+        min-height: 44px;
+    }
+
+}
+
+/* ==========================================
+   ABOUT SECTION RESPONSIVENESS
+========================================== */
+
+@media (max-width: 991px) {
+
+    .about-section {
+        padding: 100px 6%;
+    }
+
+    .about-header {
+        margin-bottom: 60px;
+    }
+
+    .about-content {
+        padding-left: 0;
+        margin-top: 55px;
+    }
+
+    .character-image {
+        height: 450px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .about-section {
+        padding: 85px 6%;
+    }
+
+    .about-header h2 {
+        font-size: clamp(48px, 11vw, 75px);
+        letter-spacing: -2px;
+    }
+
+    .character-image {
+        height: 400px;
+    }
+
+    .character-overlay h3 {
+        font-size: 28px;
+    }
+
+    .about-content {
+        margin-top: 45px;
+    }
+
+    .about-content h3 {
+        font-size: 43px;
+    }
+
+    .about-content p {
+        font-size: 13px;
+    }
+
+    .about-stats {
+        margin-top: 75px;
+        gap: 12px;
+    }
+
+    .stat-box h3 {
+        font-size: 32px;
+    }
+
+    .stat-box span {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .character-image {
+        height: 340px;
+    }
+
+    .about-content h3 {
+        font-size: 36px;
+    }
+
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .stat-box h3 {
+        font-size: 35px;
+    }
+
+}
